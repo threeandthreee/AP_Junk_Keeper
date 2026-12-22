@@ -88,5 +88,5 @@ class JunkKeeperWorld(World):
                 else:
                     break
             
-            if True:
+            if actually_excluded or actually_prioritized:
                 logger.info(f"Junk Keeper for slot {info.name}: {actually_excluded} excluded, {actually_prioritized} prioritized")
