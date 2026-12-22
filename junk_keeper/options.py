@@ -13,15 +13,36 @@ class JunkKeepPercentage(Range):
     range_start = 0
     range_end = 100
 
-class SlotExceptions(OptionDict):
+class JunkKeepSlotExceptions(OptionDict):
     """
     Override `Junk Keep Percentage` for specific slots.
     """
     rich_text_doc = True
-    display_name = "Slot Exceptions"
+    display_name = "Junk Keep Slot Exceptions"
+    schema = Schema({Optional(str): int})
+
+class ProgKeepPercentage(Range):
+    """
+    Prioritize locations in worlds equal to this percentage
+    of progression items they put into the multiworld.
+    """
+    rich_text_doc = True
+    display_name = "Progression Keep Percentage"
+    default = 0
+    range_start = 0
+    range_end = 100
+
+class ProgKeepSlotExceptions(OptionDict):
+    """
+    Override `Progression Keep Percentage` for specific slots.
+    """
+    rich_text_doc = True
+    display_name = "Progression Keep Slot Exceptions"
     schema = Schema({Optional(str): int})
 
 @dataclass
 class JunkKeeperOptions(PerGameCommonOptions):
     junk_keep_percentage: JunkKeepPercentage
-    slot_exceptions: SlotExceptions
+    junk_keep_slot_exceptions: JunkKeepSlotExceptions
+    prog_keep_percentage: ProgKeepPercentage
+    prog_keep_slot_exceptions: ProgKeepSlotExceptions

@@ -19,7 +19,7 @@ Junk Keeper:
     # 100 useless items contributed to the item pool.
     junk_keep_percentage: 75
 
-    slot_exceptions:
+    junk_keep_slot_exceptions:
         # Configuring a slot name here overrides the percentage
         # set in junk_keep_percentage. So in this case the
         # slot "some_slot_name" will have 90 locations excluded
@@ -36,7 +36,7 @@ Junk Keeper:
 ```yaml
 Junk Keeper:
     junk_keep_percentage: 0
-    slot_exceptions:
+    junk_keep_slot_exceptions:
         that_slot: 75
 ```
 
