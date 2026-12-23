@@ -23,7 +23,7 @@ Junk Keeper:
         # Configuring a slot name here overrides the percentage
         # set in junk_keep_percentage. So in this case the
         # slot "some_slot_name" will have 90 locations excluded
-        # for every useless item it contributes to the iem pool.
+        # for every 100 useless items it contributes to the iem pool.
         some_slot_name: 90
 
         # Setting the percentage to zero means that no locations
